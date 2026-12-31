@@ -1,0 +1,37 @@
+/* ΔΙΟΡΘΩΣΗ ΕΠΑΝΩ ΜΕΡΟΥΣ */
+
+.demo-card {
+padding-top: env(safe-area-inset-top);
+}
+
+/* ΔΙΟΡΘΩΣΗ ΥΨΟΥΣ ΟΘΟΝΗΣ */
+
+.demo-card {
+height: 100dvh;
+min-height: 100dvh;
+margin: 0;
+}
+
+/* ΦΟΝΤΟ ΠΛΗΡΟΥΣ ΟΘΟΝΗΣ */
+
+.fixed-background {
+position: absolute;
+inset: 0;
+background-size: cover;
+background-position: center center;
+}
+
+/* ΔΙΟΡΘΩΣΗ ΕΠΑΝΩ ΠΕΡΙΟΧΗΣ IPHONE */
+
+.card-content {
+padding-top: env(safe-area-inset-top) !important;
+}
+
+.card-content > header {
+position: relative;
+top: 0 !important;
+margin-top: 0 !important;
+background: #5599df;
+color: white;
+opacity: 1;
+}
